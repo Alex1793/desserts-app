@@ -1,0 +1,14 @@
+:root {
+    --font-family: 'Red Hat Text', sans-serif;
+    --font-weight-regular: 400;
+    --font-weight-semi-bold: 600;
+    --font-weight-bold: 700;
+
+    --color-red: #C73B0F;
+    --color-rose-50: #FCF8F6;
+    --color-rose-100: #F5EEEC;
+    --color-rose-300: #CAAFA7;
+    --color-rose-400: #AD8A85;
+    --color-rose-500: #87635A;
+    --color-rose-900: #260F08;
+}

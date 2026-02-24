@@ -1,0 +1,10 @@
+body {
+	background-color: var(--color-rose-50);
+}
+
+.container {
+	display: flex;
+	justify-content: space-between;
+	padding: 88px 112px 88px 112px;
+	margin: 0 auto;
+}
